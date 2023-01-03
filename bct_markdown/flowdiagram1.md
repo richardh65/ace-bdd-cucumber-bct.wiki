@@ -7,10 +7,7 @@ FridayApplication/MainFlow.msgflow
 
 
 ## Notes
-Implement the &quot;Is it Friday?&quot; code using a Compute node.
-
-For system-level testing, curl could be used to send data
-into the flow over HTTP. 				
+Cleaned up comments might be causing bad UTF 				
 
 ---
 

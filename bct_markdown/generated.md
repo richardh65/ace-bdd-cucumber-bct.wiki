@@ -9,7 +9,7 @@
 
 | Flow Name | Total Input Messages | Total CPU | Total Elapsed Time | Average Elapsed Time | Execution Group | Comments/Notes | Subflows included | Callable Endpoints | Called Endpoints | ACE Compatible |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| [FridayApplication/MainFlow.msgflow](flowDiagram1) | 0 | 0 | 0 | 0 |  |  Implement the &quot;Is it Friday?&quot; code using a Compute node. For system-level testing, curl could be used to send data into the flow over HTTP. |  |  |  |  Y  |
+| [FridayApplication/MainFlow.msgflow](flowDiagram1) | 0 | 0 | 0 | 0 |  |  Cleaned up comments might be causing bad UTF |  |  |  |  Y  |
 
 ---
 
